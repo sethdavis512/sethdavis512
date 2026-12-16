@@ -6,7 +6,6 @@ Senior Frontend Engineer based in Austin, Texas. Native Austinite of 30+ years, 
 🤖 Building agent-native apps with React Router  
 🛒 Practical developer guides at [Tech with Seth](https://techwithseth.com)  
 🎓 Mentoring AI professionals at [A.I. Maniacs](https://ai-maniacs.com)  
-📅 Contributor to the [Remix Austin](https://www.meetup.com/remix-austin/) meetup  
 ⚽️ Austin FC supporter (Verde hasta la muerte)  
 ⚡ Electric vehicle enthusiast and Rivian fan  
 📫 Say howdy on BlueSky at [@sethdavis.tech](https://bsky.app/profile/sethdavis.tech)
